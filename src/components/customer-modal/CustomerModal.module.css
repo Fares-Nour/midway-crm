@@ -1,0 +1,95 @@
+.overlay{
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.4);
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:999;
+}
+
+.modal{
+background:white;
+padding:30px;
+border-radius:16px;
+width:450px;
+}
+
+.modal h2{
+margin-bottom:20px;
+}
+
+.modal form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.modal input,
+.modal select{
+padding:12px;
+border:1px solid #ddd;
+border-radius:8px;
+}
+
+.actions{
+display:flex;
+justify-content:flex-end;
+gap:10px;
+margin-top:15px;
+}
+
+.actions button{
+padding:10px 18px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.actions button:last-child{
+background:#2563EB;
+color:white;
+}
+.editBtn{
+    background:#2563EB;
+    color:white;
+    border:none;
+    padding:8px 14px;
+    border-radius:6px;
+    cursor:pointer;
+    margin-right:8px;
+}
+
+.deleteBtn{
+    background:#EF4444;
+    color:white;
+    border:none;
+    padding:8px 14px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.editBtn:hover{
+    opacity:.9;
+}
+
+.deleteBtn:hover{
+    opacity:.9;
+}
+.actions{
+display:flex;
+gap:12px;
+align-items:center;
+}
+
+.search{
+padding:10px 14px;
+border:1px solid #ddd;
+border-radius:8px;
+width:240px;
+outline:none;
+}
+
+.search:focus{
+border-color:#2563EB;
+}
